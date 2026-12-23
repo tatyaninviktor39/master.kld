@@ -4,325 +4,237 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Виктор Татьянин — муж на час в Калининграде</title>
-<meta name="description" content="Муж на час в Калининграде: мелкий ремонт, сантехника, электрика, сборка мебели. Цена до начала работы, свой инструмент, чек самозанятого.">
+<meta name="description" content="Мелкий ремонт, сантехника, электрика, сборка мебели в Калининграде. Цена до начала работы, свой инструмент, чек самозанятого.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --cream:#faf6ef; --sand:#f3ead9; --beige:#e9dcc3; --card:#fffdf8;
-  --coffee:#4a3a28; --cocoa:#6b5236; --caramel:#c68a4b; --terra:#b86b3c;
-  --ink:#2e2317; --muted:#7a6a55; --line:#e7d9c2;
+ --cream:#faf6ef; --sand:#f3e9db; --caramel:#c98b4b; --terra:#c0662f; --coffee:#3c2a1e;
+ --ink:#4a3527; --soft:#8a7360; --card:#fffdf9; --line:#e8dcc9;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:'Manrope',sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;font-size:17px}
-h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.2}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+body{font-family:'Manrope',-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink);line-height:1.7;font-size:17px}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;color:var(--coffee);line-height:1.2}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 
-/* NAV */
-nav{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-family:'Playfair Display',serif;font-weight:800;font-size:20px;color:var(--coffee)}
-.logo span{color:var(--caramel)}
-.nav-btns{display:flex;gap:10px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:15px;transition:transform .18s,box-shadow .18s;cursor:pointer;border:none}
-.btn:hover{transform:translateY(-2px)}
-.btn-primary{background:linear-gradient(135deg,var(--caramel),var(--terra));color:#fff;box-shadow:0 6px 18px rgba(184,107,60,.35)}
-.btn-ghost{background:#fff;color:var(--coffee);border:1.5px solid var(--line)}
-.btn-ghost:hover{border-color:var(--caramel)}
-.btn-dark{background:var(--coffee);color:#f5ead8}
+/* ---------- шапка ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--coffee)}
+.logo span{color:var(--terra)}
+.nav-actions{display:flex;gap:10px;align-items:center}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:800;font-size:15px;text-decoration:none;transition:.25s;border:none;cursor:pointer}
+.btn-main{background:linear-gradient(135deg,var(--caramel),var(--terra));color:#fff;box-shadow:0 6px 18px rgba(192,102,47,.35)}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(192,102,47,.45)}
+.btn-ghost{background:transparent;color:var(--coffee);border:1.5px solid var(--caramel)}
+.btn-ghost:hover{background:var(--sand)}
 
-/* HERO */
-.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#f6ecda 0%,#efe0c6 45%,#e8d3ae 100%);padding:84px 0 96px}
-.hero::before{content:"";position:absolute;right:-120px;top:-140px;width:520px;height:520px;border-radius:50%;
-  background:radial-gradient(circle at 40% 40%,rgba(255,214,140,.9),rgba(255,214,140,0) 70%)}
-.hero::after{content:"";position:absolute;left:-80px;bottom:-160px;width:420px;height:420px;border-radius:50%;
-  background:radial-gradient(circle at 50% 50%,rgba(198,138,75,.25),rgba(198,138,75,0) 70%)}
-.hero-window{position:absolute;top:40px;right:6%;width:190px;height:250px;border-radius:14px;
-  background:linear-gradient(180deg,#fff8ea,#f3e2b8);border:9px solid rgba(255,255,255,.75);
-  box-shadow:0 18px 45px rgba(122,90,44,.18);transform:rotate(2deg)}
-.hero-window::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:9px;background:rgba(255,255,255,.75);transform:translateX(-50%)}
-.hero-window::after{content:"";position:absolute;top:50%;left:0;right:0;height:9px;background:rgba(255,255,255,.75)}
-.hero-sun{position:absolute;top:84px;right:9%;width:64px;height:64px;border-radius:50%;
-  background:radial-gradient(circle,#ffe9b0,#f8c86a);box-shadow:0 0 60px 22px rgba(248,200,106,.55)}
-.hero-sofa{position:absolute;bottom:-14px;right:3%;width:300px;height:120px;opacity:.9}
-.hero-in{position:relative;z-index:2;max-width:640px}
-.kicker{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--cocoa);
-  padding:7px 16px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:22px}
-.hero h1{font-size:clamp(38px,6vw,58px);font-weight:800;color:var(--coffee);margin-bottom:18px}
-.hero h1 em{font-style:normal;color:var(--terra)}
-.hero p.lead{font-size:19px;color:var(--muted);max-width:520px;margin-bottom:30px}
-.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
-.hero-note{margin-top:26px;font-size:14px;color:var(--muted)}
-.hero-note b{color:var(--coffee)}
+/* ---------- герой: рисованное солнце, окно, диван ---------- */
+.hero{position:relative;overflow:hidden;padding:84px 0 96px;background:linear-gradient(160deg,#fbf3e4 0%,#f6e7d0 55%,#f0dcbc 100%)}
+.hero::before{content:"";position:absolute;top:-140px;right:-90px;width:380px;height:380px;border-radius:50%;
+ background:radial-gradient(circle,rgba(255,196,110,.85),rgba(255,196,110,0) 68%)}
+.hero::after{content:"";position:absolute;bottom:-120px;left:-80px;width:340px;height:340px;border-radius:50%;
+ background:radial-gradient(circle,rgba(201,139,75,.18),rgba(201,139,75,0) 70%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.kicker{display:inline-block;background:var(--coffee);color:#f6e7d0;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(38px,5.5vw,58px);margin-bottom:18px}
+.hero h1 em{font-style:italic;color:var(--terra)}
+.hero p.lead{font-size:19px;max-width:34em;margin-bottom:30px;color:var(--soft)}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero-note{margin-top:22px;font-size:14px;color:var(--soft)}
 
-/* SECTIONS */
-section{padding:76px 0}
-.sec-head{margin-bottom:40px}
-.sec-head .tag{color:var(--caramel);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
-.sec-head h2{font-size:clamp(28px,4vw,40px);color:var(--coffee);margin-top:8px}
-.sec-head p{color:var(--muted);max-width:620px;margin-top:12px}
+/* рисованная комната */
+.room{position:relative;height:340px;border-radius:26px;overflow:hidden;box-shadow:0 24px 48px rgba(60,42,30,.18);
+ background:linear-gradient(180deg,#fdf3df 0%,#f7e3c2 45%,#e9cf9f 100%)}
+.room .window{position:absolute;top:26px;left:34px;width:44%;height:56%;border-radius:14px;
+ background:linear-gradient(180deg,#ffeed0,#ffddad);border:10px solid #fffdf9;box-shadow:0 10px 30px rgba(60,42,30,.12)}
+.room .sun{position:absolute;top:52px;left:60px;width:74px;height:74px;border-radius:50%;
+ background:radial-gradient(circle,#ffd98a,#ffb45f);box-shadow:0 0 60px 24px rgba(255,190,110,.55);animation:glow 5s ease-in-out infinite}
+@keyframes glow{0%,100%{box-shadow:0 0 50px 18px rgba(255,190,110,.45)}50%{box-shadow:0 0 80px 34px rgba(255,190,110,.65)}}
+.room .sofa{position:absolute;bottom:0;right:-30px;width:78%;height:44%;
+ background:linear-gradient(180deg,#d9b98c,#c79a63);border-radius:26px 26px 0 0}
+.room .sofa::before{content:"";position:absolute;top:-26px;left:30px;right:30px;height:40px;background:#e2c49b;border-radius:18px 18px 0 0}
+.room .cushion{position:absolute;bottom:34%;right:36%;width:64px;height:52px;background:#f3d9ae;border-radius:12px;transform:rotate(-8deg)}
+.room .lamp{position:absolute;top:0;right:12%;width:6px;height:90px;background:#8a7360}
+.room .lamp::before{content:"";position:absolute;top:-6px;left:-22px;width:50px;height:34px;background:#c98b4b;border-radius:0 0 26px 26px}
+.room .plant{position:absolute;bottom:0;left:22px;width:56px;height:78px;background:#8a9b6e;border-radius:0 0 20px 20px}
+.room .plant::before{content:"";position:absolute;top:-26px;left:-8px;width:72px;height:40px;background:#7d8f61;border-radius:50% 50% 40% 40%}
 
-/* ABOUT */
-.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
-.about-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px;box-shadow:0 14px 40px rgba(122,90,44,.10)}
-.about-card h3{font-size:24px;color:var(--coffee);margin-bottom:14px}
-.about-card p{color:#5b4c39;margin-bottom:14px}
-.fact-row{display:flex;gap:14px;margin-top:22px;flex-wrap:wrap}
-.fact{background:var(--sand);border-radius:16px;padding:14px 18px;flex:1;min-width:130px}
-.fact b{display:block;font-size:22px;color:var(--terra);font-family:'Playfair Display',serif}
-.fact span{font-size:13px;color:var(--muted)}
+/* ---------- блоки ---------- */
+section{padding:72px 0}
+.sec-title{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+.sec-sub{color:var(--soft);max-width:40em;margin-bottom:38px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 4px 14px rgba(60,42,30,.06);transition:.25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(60,42,30,.14)}
+.card .ico{font-size:30px;display:block;margin-bottom:12px}
+.card h3{font-size:20px;margin-bottom:8px}
 
-/* PRICE */
-.price-band{background:linear-gradient(160deg,#f7efdf,#f0e2c8);border-radius:32px;padding:48px clamp(20px,5vw,54px);box-shadow:0 20px 50px rgba(122,90,44,.12)}
-.price-cols{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
-.pcard{background:var(--card);border-radius:20px;padding:24px 22px;border:1px solid var(--line);box-shadow:0 8px 24px rgba(122,90,44,.08);transition:transform .2s,box-shadow .2s}
-.pcard:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(122,90,44,.16)}
-.pcard h3{font-size:19px;color:var(--coffee);padding-bottom:10px;border-bottom:2px solid var(--sand);margin-bottom:8px}
-.prow{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
-.prow:last-child{border-bottom:none}
-.prow .p{white-space:nowrap;font-weight:800;color:var(--terra)}
-.prow small{display:block;color:var(--muted);font-size:12.5px}
-.price-foot{margin-top:26px;background:#fff;border:1.5px dashed var(--caramel);border-radius:16px;padding:16px 20px;font-size:14.5px;color:var(--cocoa)}
+.dark{background:var(--coffee);color:#f2e5d3}
+.dark h2{color:#fdf6ea}
+.dark p{color:#cbb5a0}
+.dark .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12);color:#f2e5d3}
+.dark .card h3{color:#fdf6ea}
+.dark .card .ico{filter:sepia(1) saturate(3) hue-rotate(-15deg)}
 
-/* STEPS */
-.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
-.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 18px;text-align:center;box-shadow:0 8px 24px rgba(122,90,44,.08);transition:transform .2s}
-.step:hover{transform:translateY(-5px)}
-.step .num{width:46px;height:46px;border-radius:50%;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;
-  background:linear-gradient(135deg,var(--caramel),var(--terra));color:#fff;font-weight:800;font-family:'Playfair Display',serif;font-size:20px;box-shadow:0 6px 16px rgba(184,107,60,.35)}
-.step h3{font-size:16.5px;color:var(--coffee);margin-bottom:8px}
-.step p{font-size:13.5px;color:var(--muted)}
+/* прайс */
+.price-wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.price-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 4px 14px rgba(60,42,30,.06)}
+.price-card h3{font-size:19px;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid var(--sand)}
+.price-card ul{list-style:none}
+.price-card li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+.price-card li:last-child{border-bottom:none}
+.price-card li b{color:var(--terra);white-space:nowrap;font-weight:800}
+.price-note{margin-top:24px;font-size:14px;color:var(--soft);text-align:center}
 
-/* WHY (dark) */
-.why{background:radial-gradient(1200px 500px at 80% -10%,#6b5236,#3d2f1e 60%);border-radius:32px;color:#f2e7d3;padding:56px clamp(22px,5vw,56px)}
-.why h2{font-size:clamp(26px,4vw,36px);color:#f8eeda;margin-bottom:30px}
-.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.why-item{background:rgba(255,255,255,.06);border:1px solid rgba(248,222,180,.18);border-radius:18px;padding:22px}
-.why-item b{display:block;font-family:'Playfair Display',serif;font-size:18px;color:#f3d9a6;margin-bottom:8px}
-.why-item p{font-size:14.5px;color:#e6d7bd}
+/* шаги */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:step}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 18px;text-align:center;transition:.25s}
+.step:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(60,42,30,.13)}
+.step::before{counter-increment:step;content:counter(step);display:inline-flex;align-items:center;justify-content:center;
+ width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--caramel),var(--terra));color:#fff;font-weight:800;margin-bottom:12px;font-family:'Playfair Display',serif;font-size:18px}
+.step h3{font-size:17px;margin-bottom:6px}
+.step p{font-size:14px;color:var(--soft)}
 
-/* CONTACT */
-.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.ccard{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px 24px;text-align:center;box-shadow:0 10px 30px rgba(122,90,44,.10);transition:transform .2s}
-.ccard:hover{transform:translateY(-5px)}
-.ccard .ic{width:56px;height:56px;border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-size:24px;background:linear-gradient(135deg,var(--caramel),var(--terra));box-shadow:0 8px 20px rgba(184,107,60,.35)}
-.ccard h3{font-size:19px;color:var(--coffee);margin-bottom:8px}
-.ccard p{font-size:14px;color:var(--muted);margin-bottom:18px}
-.ccard .btn{width:100%}
+/* контакты */
+.contact-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.contact-cards .card{text-align:center;padding:34px 20px}
+.contact-cards .btn{margin-top:16px;width:100%}
+.big-phone{font-family:'Playfair Display',serif;font-size:clamp(26px,4vw,38px);color:var(--coffee);text-decoration:none;display:block;margin-top:6px}
 
-footer{background:var(--coffee);color:#cbbba0;padding:30px 0;font-size:14px;text-align:center}
-footer b{color:#f3d9a6}
+footer{background:var(--sand);padding:30px 0;font-size:13.5px;color:var(--soft);text-align:center}
+.ver{opacity:.6;margin-top:6px}
 
-@media(max-width:920px){
-  .about-grid{grid-template-columns:1fr}
-  .price-cols{grid-template-columns:1fr}
-  .steps{grid-template-columns:repeat(2,1fr)}
-  .why-grid{grid-template-columns:1fr}
-  .contact-grid{grid-template-columns:1fr}
-  .hero-window,.hero-sun{display:none}
-  .hero-sofa{width:200px;opacity:.6}
+/* ---------- мобильная адаптация ---------- */
+@media (max-width:900px){
+ .hero-grid{grid-template-columns:1fr;gap:34px}
+ .room{height:260px}
+ .grid-3,.price-wrap,.contact-cards{grid-template-columns:repeat(2,1fr)}
+ .steps{grid-template-columns:repeat(2,1fr)}
 }
-@media(max-width:560px){
-  body{font-size:16px}
-  section{padding:56px 0}
-  .hero{padding:56px 0 70px}
-  .steps{grid-template-columns:1fr}
-  .btn{width:100%}
-  .nav-btns .btn{padding:10px 16px;font-size:14px}
-  .hero-btns .btn{width:100%}
-  .price-band{padding:30px 18px}
-  .nav .nav-btns .btn-ghost{display:none}
+@media (max-width:600px){
+ body{font-size:16px}
+ .nav .btn-ghost{display:none}
+ .nav-actions .btn-main{padding:11px 18px;font-size:14px}
+ .grid-3,.price-wrap,.contact-cards,.steps{grid-template-columns:1fr}
+ section{padding:52px 0}
+ .hero{padding:56px 0 64px}
+ .btn{width:100%;text-align:center}
+ .hero-cta .btn{width:auto;flex:1;min-width:140px}
 }
 </style>
 </head>
 <body>
 
-<nav>
-  <div class="wrap nav-in">
-    <div class="logo">Виктор <span>Татьянин</span></div>
-    <div class="nav-btns">
-      <a class="btn btn-ghost" href="#price">Прайс</a>
-      <a class="btn btn-primary" href="tel:+79660336047">Позвонить</a>
-    </div>
+<header>
+ <div class="wrap nav">
+  <div class="logo">Виктор <span>Татьянин</span></div>
+  <div class="nav-actions">
+   <a class="btn btn-ghost" href="https://t.me/scorsese39">Telegram</a>
+   <a class="btn btn-ghost" href="https://max.ru/u/f9LHodD0cOJcH1MgtU5bYlTfN6xQ0XZ9rHQmrRSaDOnQlyGUBD-6hYf1Xos">MAX</a>
+   <a class="btn btn-main" href="tel:+79660336047">📞 +7 966 033-60-47</a>
   </div>
-</nav>
-
-<header class="hero">
-  <div class="hero-window"></div>
-  <div class="hero-sun"></div>
-  <div class="wrap hero-in">
-    <span class="kicker">Муж на час · Калининград</span>
-    <h1>Дом, в котором <em>всё на своих местах</em></h1>
-    <p class="lead">Мелкий ремонт, сантехника, электрика и сборка мебели — спокойно, аккуратно и с понятной ценой до начала работы.</p>
-    <div class="hero-btns">
-      <a class="btn btn-primary" href="tel:+79660336047">Позвонить: +7 966 033-60-47</a>
-      <a class="btn btn-ghost" href="https://t.me/scorsese39">Telegram: @scorsese39</a>
-      <a class="btn btn-dark" href="https://max.ru/u/f9LHodD0cOJcH1MgtU5bYlTfN6xQ0XZ9rHQmrRSaDOnQlyGUBD-6hYf1Xos">Написать в MAX</a>
-    </div>
-    <p class="hero-note"><b>Цена озвучивается до начала работы</b> и не меняется в процессе · Свой инструмент · Чек самозанятого по запросу</p>
-  </div>
+ </div>
 </header>
 
-<section id="about">
-  <div class="wrap about-grid">
-    <div class="about-card">
-      <h3>Знакомимся?</h3>
-      <p>Меня зовут Виктор. Приезжаю с полным набором инструмента, говорю цену до того, как возьму отвёртку, и убираю за собой так, будто меня тут не было — только работа сделана.</p>
-      <p>Беру мелкий ремонт, который неудобно заказывать «большим» фирмам: повесить, собрать, починить, заменить, устранить протечку. Один выезд — один решённый список дел.</p>
-      <div class="fact-row">
-        <div class="fact"><b>8:00–21:00</b><span>ежедневно на связи</span></div>
-        <div class="fact"><b>0 ₽</b><span>выезд по Калининграду</span></div>
-        <div class="fact"><b>Чек</b><span>официально, самозанятый</span></div>
-      </div>
-    </div>
-    <div class="about-card">
-      <h3>Почему без «качественно и профессионально»</h3>
-      <p>Слово «качественно» пишут все — его стоит только на деле. Поэтому обещаю то, что можно проверить сразу: цену до начала работы, аккуратность и честный совет, если ремонт вам вообще не нужен.</p>
-    </div>
+<div class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="kicker">Муж на час · Калининград</span>
+   <h1>Дом, в котором<br><em>всё на своих местах</em></h1>
+   <p class="lead">Мелкий ремонт, сантехника, электрика, сборка мебели. Цену называю до начала работы — и не меняю в процессе. Свой инструмент, чек самозанятого по запросу.</p>
+   <div class="hero-cta">
+    <a class="btn btn-main" href="tel:+79660336047">Позвонить сейчас</a>
+    <a class="btn btn-ghost" href="https://t.me/scorsese39">Написать в Telegram</a>
+   </div>
+   <p class="hero-note">Ежедневно с 8:00 до 21:00 · Выезд по Калининграду</p>
   </div>
+  <div class="room" aria-hidden="true">
+   <div class="window"></div><div class="sun"></div>
+   <div class="lamp"></div>
+   <div class="sofa"></div><div class="cushion"></div>
+   <div class="plant"></div>
+  </div>
+ </div>
+</div>
+
+<section id="why">
+ <div class="wrap">
+  <h2 class="sec-title">Почему ко мне обращаются</h2>
+  <p class="sec-sub">Слово «качественно» здесь не напишу — его пишут все. Вместо него — то, что можно проверить.</p>
+  <div class="grid-3">
+   <div class="card"><span class="ico">💵</span><h3>Цена — до начала работы</h3><p>Согласовываем сумму заранее. В процессе она не растёт: если что-то усложнилось, обсуждаю с вами до того, как делать.</p></div>
+   <div class="card"><span class="ico">🧾</span><h3>Самозанятый, чек по запросу</h3><p>Официальный статус. Для квартирных чатов, арендодателей и организаций — закрывающие документы без проблем.</p></div>
+   <div class="card"><span class="ico">🧰</span><h3>Свой инструмент</h3><p>Приезжаю с полным набором. Ничего докупать и «ждать пока привезёт» не придётся.</p></div>
+   <div class="card"><span class="ico">⏰</span><h3>Приезжаю, когда договорились</h3><p>Опоздание — не про нас. Если планы меняются, предупреждаю заранее, а не «уже в пути» на два часа.</p></div>
+   <div class="card"><span class="ico">🧹</span><h3>Убираю за собой</h3><p>Мусор и упаковка уходят вместе со мной. Вам остаётся только результат.</p></div>
+   <div class="card"><span class="ico">🤝</span><h3>Говорю по делу</h3><p>Понятным языком объясняю, что и почему делаю. Без «ну тут так сделать нельзя, но попробуем».</p></div>
+  </div>
+ </div>
 </section>
 
-<section id="price">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="tag">Прайс-лист 2026</span>
-      <h2>Понятные цены, как в меню</h2>
-      <p>Цифры ниже — стартовые. Точная сумма называется до начала работы и фиксируется: никаких «допов по ходу дела».</p>
-    </div>
-    <div class="price-band">
-      <div class="price-cols">
-
-        <div class="pcard">
-          <h3>Мебель и сборка</h3>
-          <div class="prow"><span>Сборка шкафа <small>1–2 двери</small></span><span class="p">1 200 ₽</span></div>
-          <div class="prow"><span>Сборка шкафа <small>3–4 двери</small></span><span class="p">2 000 ₽</span></div>
-          <div class="prow"><span>Сборка комода</span><span class="p">900 ₽</span></div>
-          <div class="prow"><span>Сборка письменного стола</span><span class="p">800 ₽</span></div>
-          <div class="prow"><span>Сборка кухни <small>за модуль</small></span><span class="p">1 500 ₽</span></div>
-          <div class="prow"><span>Мелкий ремонт мебели</span><span class="p">от 500 ₽</span></div>
-          <div class="prow"><span>Гардеробная система</span><span class="p">от 1 500 ₽</span></div>
-          <div class="prow"><span>Демонтаж мебели / дверей</span><span class="p">от 800 ₽</span></div>
-          <div class="prow"><span>Демонтаж межкомнатной двери</span><span class="p">500 ₽</span></div>
-        </div>
-
-        <div class="pcard">
-          <h3>Электрика и свет</h3>
-          <div class="prow"><span>Замена и установка лампы</span><span class="p">300 ₽</span></div>
-          <div class="prow"><span>Монтаж светильника / бра</span><span class="p">700 ₽</span></div>
-          <div class="prow"><span>Установка розеток</span><span class="p">500 ₽</span></div>
-          <div class="prow"><span>Установка выключателей</span><span class="p">450 ₽</span></div>
-          <div class="prow"><span>Электромонтажные работы <small>проводка, подключение</small></span><span class="p">от 800 ₽</span></div>
-          <div class="prow"><span>Прокладка интернет-кабеля</span><span class="p">500 ₽</span></div>
-        </div>
-
-        <div class="pcard">
-          <h3>Сантехника</h3>
-          <div class="prow"><span>Установка и ремонт сантехники</span><span class="p">от 800 ₽</span></div>
-          <div class="prow"><span>Установка раковины</span><span class="p">1 200 ₽</span></div>
-          <div class="prow"><span>Установка смесителя</span><span class="p">700 ₽</span></div>
-          <div class="prow"><span>Устранение протечек</span><span class="p">от 800 ₽</span></div>
-          <div class="prow"><span>Устранение засоров</span><span class="p">от 800 ₽</span></div>
-          <div class="prow"><span>Установка душевой кабины</span><span class="p">2 500 ₽</span></div>
-          <div class="prow"><span>Установка фильтра для воды</span><span class="p">1 200 ₽</span></div>
-        </div>
-
-        <div class="pcard">
-          <h3>Двери и фурнитура</h3>
-          <div class="prow"><span>Установка дверных ручек и замков</span><span class="p">500 ₽</span></div>
-          <div class="prow"><span>Установка дверных порожков</span><span class="p">600 ₽</span></div>
-          <div class="prow"><span>Ремонт замка</span><span class="p">от 600 ₽</span></div>
-          <div class="prow"><span>Установка и ремонт доводчиков</span><span class="p">600 ₽</span></div>
-        </div>
-
-        <div class="pcard">
-          <h3>Дом и декор</h3>
-          <div class="prow"><span>Установка и монтаж карнизов</span><span class="p">600 ₽</span></div>
-          <div class="prow"><span>Установка потолочных карнизов</span><span class="p">800 ₽</span></div>
-          <div class="prow"><span>Установка полок</span><span class="p">500 ₽</span></div>
-          <div class="prow"><span>Установка зеркал</span><span class="p">600 ₽</span></div>
-          <div class="prow"><span>Установка кронштейна ТВ</span><span class="p">800 ₽</span></div>
-          <div class="prow"><span>Навеска картин</span><span class="p">400 ₽</span></div>
-          <div class="prow"><span>Установка настенных часов</span><span class="p">300 ₽</span></div>
-          <div class="prow"><span>Установка сушилки для белья</span><span class="p">600 ₽</span></div>
-          <div class="prow"><span>Установка жалюзи</span><span class="p">800 ₽</span></div>
-          <div class="prow"><span>Ремонт жалюзи</span><span class="p">от 600 ₽</span></div>
-        </div>
-
-        <div class="pcard">
-          <h3>Ремонт и прочее</h3>
-          <div class="prow"><span>Укладка напольных покрытий</span><span class="p">от 700 ₽/м²</span></div>
-          <div class="prow"><span>Оклейка стен обоями</span><span class="p">от 350 ₽/м²</span></div>
-          <div class="prow"><span>Швы и герметизация</span><span class="p">от 500 ₽</span></div>
-          <div class="prow"><span>Установка плинтуса</span><span class="p">от 300 ₽/м.л.</span></div>
-          <div class="prow"><span>Сборка стеллажа</span><span class="p">700 ₽</span></div>
-          <div class="prow"><span>Установка вытяжки</span><span class="p">800 ₽</span></div>
-          <div class="prow"><span>Настройка бытовой техники</span><span class="p">700 ₽</span></div>
-          <div class="prow"><span>Ремонт и регулировка окон</span><span class="p">от 600 ₽</span></div>
-          <div class="prow"><span>Консультация мастера</span><span class="p">300 ₽</span></div>
-          <div class="prow"><span>Прочие мелкие работы</span><span class="p">договорная</span></div>
-        </div>
-
-      </div>
-      <div class="price-foot"><b>Не нашли свою задачу в списке?</b> Опишите её в Telegram или MAX — назову цену в течение получаса. Сложные и нестандартные задачи люблю больше всего.</div>
-    </div>
-  </div>
+<section id="price" style="background:var(--sand)">
+ <div class="wrap">
+  <h2 class="sec-title">Услуги и цены</h2>
+  <p class="sec-sub">Цены «от» зависят от объёма и сложности — точную сумму назову после короткого разговора или фото задачи в мессенджере.</p>
+  <div class="price-wrap"><section class="price-card"><h3>🪑 Мебель и сборка</h3><ul><li><span>Сборка шкафа (1–2 дверный)</span><b>1200 ₽</b></li><li><span>Сборка шкафа (3–4 дверный)</span><b>2000 ₽</b></li><li><span>Сборка комода</span><b>900 ₽</b></li><li><span>Сборка письменного стола</span><b>800 ₽</b></li><li><span>Сборка кухни (модуль)</span><b>1500 ₽</b></li><li><span>Сборка стеллажа</span><b>700 ₽</b></li><li><span>Мелкий ремонт мебели</span><b>от 500 ₽</b></li><li><span>Демонтаж мебели / дверей</span><b>от 800 ₽</b></li><li><span>Демонтаж межкомнатной двери</span><b>500 ₽</b></li><li><span>Установка гардеробной системы</span><b>от 1500 ₽</b></li></ul></section>
+<section class="price-card"><h3>💡 Электрика и свет</h3><ul><li><span>Монтаж светильников / бра</span><b>700 ₽</b></li><li><span>Замена и установка лампы</span><b>300 ₽</b></li><li><span>Установка розеток</span><b>500 ₽</b></li><li><span>Установка выключателей</span><b>450 ₽</b></li><li><span>Электромонтажные работы (проводка, подключение)</span><b>800 ₽ <small>от типа</small></b></li><li><span>Прокладка интернет-кабеля</span><b>500 ₽</b></li><li><span>Установка вытяжки</span><b>800 ₽</b></li><li><span>Настройка бытовой техники</span><b>700 ₽</b></li></ul></section>
+<section class="price-card"><h3>🚰 Сантехника</h3><ul><li><span>Установка и ремонт сантехники</span><b>от 800 ₽</b></li><li><span>Установка раковины</span><b>1200 ₽</b></li><li><span>Установка смесителя</span><b>700 ₽</b></li><li><span>Устранение протечек</span><b>от 800 ₽</b></li><li><span>Устранение засоров</span><b>от 800 ₽</b></li><li><span>Установка душевой кабины</span><b>2500 ₽</b></li><li><span>Установка фильтра для воды</span><b>1200 ₽</b></li></ul></section>
+<section class="price-card"><h3>🚪 Двери и фурнитура</h3><ul><li><span>Установка дверных ручек и замков</span><b>500 ₽</b></li><li><span>Установка дверных порожков</span><b>600 ₽</b></li><li><span>Ремонт замка</span><b>от 600 ₽</b></li><li><span>Установка и ремонт доводчиков</span><b>600 ₽</b></li><li><span>Ремонт и регулировка окон</span><b>от 600 ₽</b></li></ul></section>
+<section class="price-card"><h3>🖼️ Дом и декор</h3><ul><li><span>Установка и монтаж карнизов</span><b>600 ₽</b></li><li><span>Установка потолочных карнизов</span><b>800 ₽</b></li><li><span>Установка полок</span><b>500 ₽</b></li><li><span>Установка зеркал</span><b>600 ₽</b></li><li><span>Установка кронштейна ТВ</span><b>800 ₽</b></li><li><span>Навеска картин</span><b>400 ₽</b></li><li><span>Установка настенных часов</span><b>300 ₽</b></li><li><span>Установка сушилки для белья</span><b>600 ₽</b></li><li><span>Установка жалюзи</span><b>800 ₽</b></li><li><span>Ремонт жалюзи</span><b>от 600 ₽</b></li><li><span>Оклейка стен обоями</span><b>от 350 ₽/м²</b></li><li><span>Установка плинтуса</span><b>от 300 ₽/м.л.</b></li></ul></section>
+<section class="price-card"><h3>🧱 Отделка и полы</h3><ul><li><span>Укладка напольных покрытий</span><b>от 700 ₽/м²</b></li><li><span>Швы и герметизация</span><b>от 500 ₽</b></li></ul></section>
+<section class="price-card"><h3>🔧 Прочее</h3><ul><li><span>Консультация мастера</span><b>300 ₽</b></li><li><span>Прочие мелкие работы</span><b>договорная</b></li></ul></section>
+</div>
+  <p class="price-note">Если нужной услуги нет в списке — позвоните или напишите: большинство мелких задач решаю на месте.</p>
+ </div>
 </section>
 
-<section id="how">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="tag">Порядок работы</span>
-      <h2>Как проходит работа</h2>
-    </div>
-    <div class="steps">
-      <div class="step"><div class="num">1</div><h3>Заявка</h3><p>Звонок или сообщение в Telegram / MAX — описываете задачу.</p></div>
-      <div class="step"><div class="num">2</div><h3>Договорённость</h3><p>Согласуем время и цену. Сумма фиксируется до начала работ.</p></div>
-      <div class="step"><div class="num">3</div><h3>Выезд</h3><p>Приезжаю со своим инструментом в согласованное время.</p></div>
-      <div class="step"><div class="num">4</div><h3>Работа</h3><p>Делаю, убираю за собой, показываю результат до оплаты.</p></div>
-      <div class="step"><div class="num">5</div><h3>Гарантия</h3><p>Чек самозанятого по запросу. Гарантия на все виды работ.</p></div>
-    </div>
+<section id="steps">
+ <div class="wrap">
+  <h2 class="sec-title">Как проходит работа</h2>
+  <p class="sec-sub">Пять шагов — от первого сообщения до результата без сюрпризов.</p>
+  <div class="steps">
+   <div class="step"><h3>Заявка</h3><p>Звонок или сообщение: что нужно сделать.</p></div>
+   <div class="step"><h3>Оценка</h3><p>Уточняю детали, называю цену и время.</p></div>
+   <div class="step"><h3>Приезд</h3><p>В согласованное время, со своим инструментом.</p></div>
+   <div class="step"><h3>Работа</h3><p>Делаю, объясняю, убираю за собой.</p></div>
+   <div class="step"><h3>Гарантия</h3><p>Результат проверяю вместе с вами на месте.</p></div>
   </div>
+ </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <div class="why">
-      <h2>На чём держится спокойный ремонт</h2>
-      <div class="why-grid">
-        <div class="why-item"><b>Честная цена</b><p>Согласовали сумму — она не «доросла» в процессе. Если задача оказалась проще, заплатите меньше.</p></div>
-        <div class="why-item"><b>Аккуратность</b><p>Плёнка на мебели, уборка после работ, следа от визита нет — только сделанное дело.</p></div>
-        <div class="why-item"><b>Один выезд — все дела</b><p>Составьте список заранее: за один приезд закроем его целиком, без повторных вызовов.</p></div>
-        <div class="why-item"><b>Свой инструмент</b><p>Весь набор с собой. Ничего искать и докупать не нужно — разве что материал по желанию.</p></div>
-        <div class="why-item"><b>Честный совет</b><p>Если ремонт не нужен или выгоднее заменить вещь — скажу прямо. Сэкономленное доверие дороже разового чека.</p></div>
-        <div class="why-item"><b>Официально</b><p>Статус самозанятого: чек по запросу. Спокойно и вам, и мне.</p></div>
-      </div>
-    </div>
+<section id="contact" style="background:var(--sand)">
+ <div class="wrap">
+  <h2 class="sec-title">Как со мной связаться</h2>
+  <p class="sec-sub">Звонок быстрее всего. В мессенджерах удобно сразу прислать фото задачи — назову цену ещё до выезда.</p>
+  <div class="contact-cards">
+   <div class="card">
+    <h3>Позвонить</h3>
+    <p>Ежедневно 8:00–21:00</p>
+    <a class="big-phone" href="tel:+79660336047">+7 966 033-60-47</a>
+    <a class="btn btn-main" href="tel:+79660336047">Позвонить</a>
+   </div>
+   <div class="card">
+    <h3>Telegram</h3>
+    <p>Фото задачи, видео, срочный вопрос</p>
+    <a class="btn btn-main" href="https://t.me/scorsese39">Написать в Telegram</a>
+   </div>
+   <div class="card">
+    <h3>MAX</h3>
+    <p>Тот же номер: +7 966 033-60-47</p>
+    <a class="btn btn-main" href="https://max.ru/u/f9LHodD0cOJcH1MgtU5bYlTfN6xQ0XZ9rHQmrRSaDOnQlyGUBD-6hYf1Xos">Написать в MAX</a>
+   </div>
   </div>
-</section>
-
-<section id="contacts">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="tag">Связь</span>
-      <h2>Свяжитесь — и договоримся</h2>
-      <p>Позвоните или напишите: отвечаю сам, без диспетчеров и посредников.</p>
-    </div>
-    <div class="contact-grid">
-      <div class="ccard"><div class="ic">📞</div><h3>Позвонить</h3><p>+7 966 033-60-47<br>ежедневно 8:00–21:00</p><a class="btn btn-primary" href="tel:+79660336047">Позвонить</a></div>
-      <div class="ccard"><div class="ic">✈️</div><h3>Telegram</h3><p>@scorsese39<br>можно писать и голосом, и текстом</p><a class="btn btn-ghost" href="https://t.me/scorsese39">Написать в Telegram</a></div>
-      <div class="ccard"><div class="ic">💬</div><h3>MAX</h3><p>+7 966 033-60-47<br>личный профиль в мессенджере</p><a class="btn btn-dark" href="https://max.ru/u/f9LHodD0cOJcH1MgtU5bYlTfN6xQ0XZ9rHQmrRSaDOnQlyGUBD-6hYf1Xos">Написать в MAX</a></div>
-    </div>
-  </div>
+ </div>
 </section>
 
 <footer>
-  <div class="wrap">
-    <b>Виктор Татьянин</b> · муж на час, Калининград<br>
-    +7 966 033-60-47 · Telegram @scorsese39 · ежедневно 8:00–21:00
-  </div>
+ <div class="wrap">
+  Виктор Татьянин · Муж на час · Калининград · +7 966 033-60-47<br>
+  Телеграм: @scorsese39 · Работаю ежедневно с 8:00 до 21:00
+  <p class="ver">v4 · 23.12.2026 — сборка без внешних картинок</p>
+ </div>
 </footer>
 
 </body>
